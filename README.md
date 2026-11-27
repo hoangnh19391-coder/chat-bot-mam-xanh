@@ -1,13 +1,13 @@
-# Chatbot Mầm Xanh Box
+# Chatbot Hiên Nhà Candle
 
-Kịch bản chatbot cho dự án Marketing Automation, dựng trên thương hiệu hư cấu **Mầm Xanh Box** (hộp rau sạch giao theo tuần).
+Kịch bản chatbot cho dự án Marketing Automation, dựng trên thương hiệu hư cấu **Hiên Nhà Candle** (nến thơm sáp đậu nành handmade).
 
 Xem trực tiếp: https://hoangnh19391-coder.github.io/chat-bot-mam-xanh/
 
 ## Nội dung
 
-- **Trải nghiệm chatbot**: chat thử với bot "Mầm", kèm bảng workflow chạy song song (bước hiện tại, bộ đếm lỗi, thông tin đã thu thập, nhật ký).
-- **Persona**: persona người dùng (chị Thu Hà, 34 tuổi) và persona hệ thống (Mầm, xưng "mình", gọi "bạn").
+- **Trải nghiệm chatbot**: chat thử với bot "Bấc", kèm bảng workflow chạy song song (bước hiện tại, bộ đếm lỗi, thông tin đã thu thập, nhật ký).
+- **Persona**: persona người dùng (Ngọc Anh, 27 tuổi) và persona hệ thống (Bấc, xưng "mình", gọi "bạn").
 - **Hành trình**: 4 chặng Nhận biết → Quan tâm → Cân nhắc → Chuyển đổi.
 - **Kịch bản 6 lượt**: mỗi lượt một câu hỏi, hỏi rộng ở đầu phễu, hẹp dần khi chốt đơn.
 - **Workflow**: sơ đồ luồng cấp cao, quy tắc xử lý nhánh không khớp, bảng trạng thái.
