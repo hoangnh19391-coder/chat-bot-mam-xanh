@@ -482,7 +482,7 @@ function sys(text){const d=document.createElement("div");d.className="sys";d.tex
 function log(s){const l=$("#log");const ts=new Date().toLocaleTimeString("vi-VN");l.textContent+=`[${ts}] ${s}\n`;l.scrollTop=l.scrollHeight;}
 function setChips(list){
   chipsEl.innerHTML="";
-  (list||[]).forEach(c=>{const b=document.createElement("button");b.type="button";b.textContent=c;b.onclick=()=>{if(!busy&&!autoplay)userSay(c.replace(" (gợi ý)",""));};chipsEl.appendChild(b);});
+  (list||[]).forEach(c=>{const b=document.createElement("button");b.type="button";b.textContent=c;b.onclick=()=>{if(!autoplay)userSay(c.replace(" (gợi ý)",""));};chipsEl.appendChild(b);});
 }
 function botSay(text, meta, metaErr, chips){
   return new Promise(res=>{
@@ -553,7 +553,7 @@ async function handle(raw){
   return botSay(r.ack+"\n"+nx.ask(S.data), metaFor(nx), false, nx.chipsAlways?nx.chips(S.data):[]);
 }
 async function userSay(text){
-  if (busy) return;
+  while (busy) await new Promise(r=>setTimeout(r,100));
   addMsg("user", text||"(tin nhắn trống)");
   await handle(text);
 }
@@ -602,7 +602,7 @@ async function play(list){
 }
 function setDisabled(v){["#btnHappy","#btnFail","#btnSilent","#btnReset"].forEach(s=>$(s).disabled=v);inp.disabled=v;}
 
-$("#composer").addEventListener("submit",e=>{e.preventDefault();if(autoplay||busy)return;const v=inp.value;inp.value="";userSay(v.trim());});
+$("#composer").addEventListener("submit",e=>{e.preventDefault();if(autoplay)return;const v=inp.value;inp.value="";userSay(v.trim());});
 $("#btnHappy").onclick=()=>play(HAPPY);
 $("#btnFail").onclick=()=>play(FAIL);
 $("#btnReset").onclick=()=>{if(!busy)restart();};
