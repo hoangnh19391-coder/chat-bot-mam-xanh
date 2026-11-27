@@ -2,7 +2,7 @@
 
 Kịch bản chatbot cho dự án Marketing Automation, dựng trên thương hiệu hư cấu **Mầm Xanh Box** (hộp rau sạch giao theo tuần).
 
-Xem trực tiếp: https://hoangnh19391-coder.github.io/chatbot-mam-xanh/
+Xem trực tiếp: https://hoangnh19391-coder.github.io/chat-bot-mam-xanh/
 
 ## Nội dung
 
